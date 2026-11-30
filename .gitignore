@@ -1,0 +1,32 @@
+# ---- MAXFIY / HECh QACHON commit qilinmasin ----
+.env
+.env.*
+!.env.example
+*.pltxt
+mnemonic*
+secret*
+*.key
+
+# ---- Zaxira fayllar ----
+*.bak
+*.bak_*
+*.orig
+*.tmp
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ---- Virtual muhit ----
+venv/
+.venv/
+env/
+
+# ---- Muharrir / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
